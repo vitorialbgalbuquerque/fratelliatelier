@@ -1639,7 +1639,8 @@ button.fab{border:0;cursor:pointer;font:inherit;font-weight:600;font-size:14px}
 .banner-planner a{display:block;border-radius:4px;overflow:hidden;line-height:0;box-shadow:0 14px 30px -20px rgba(58,42,32,.55);transition:transform .3s ease}
 .banner-planner a:hover{transform:translateY(-2px)}
 .banner-planner img{width:100%;height:auto;display:block}
-#nav a.nav-planner{color:#8C5E3A;font-weight:700}
+#nav a.nav-planner{background:#8C5E3A;color:#FFFCF8!important;font-weight:700;border-radius:999px;padding:6px 14px;margin-right:4px;letter-spacing:.12em}
+#nav a.nav-planner:hover{background:#3A2A20}
 </style>
 <script>
 (function(){
@@ -1648,8 +1649,7 @@ button.fab{border:0;cursor:pointer;font:inherit;font-weight:600;font-size:14px}
     if(!nav||nav.querySelector('.nav-planner')||!nav.children.length)return;
     var a=document.createElement('a');
     a.className='nav-planner';a.href='planner2027.html';a.textContent='Planner 2027';
-    var alvo=nav.querySelector('a[href="#planners"]');
-    nav.insertBefore(a,alvo||null);
+    nav.insertBefore(a,nav.firstChild);
   }
   var nav=document.getElementById('nav');
   if(nav){new MutationObserver(poe).observe(nav,{childList:true});poe();}
