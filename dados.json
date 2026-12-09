@@ -857,67 +857,11 @@
       "ativa": true,
       "grid": "three",
       "alt": false,
-      "eyebrow": "05 · Planners, cadernos e cadernetas",
-      "chip": "Planners & Cadernos",
-      "passos": [
-        "<strong>Escolha o modelo</strong> — planner católico, agenda ou caderno.",
-        "<strong>Escolha o miolo</strong> — três opções de interior, apenas para o planner.",
-        "<strong>Envie inspirações</strong> de capa para desenharmos a sua.",
-        "<strong>Escolha a laminação</strong> — glossy ou fosca.",
-        "<strong>Escolha o nome</strong> do hotstamping: dourado, prata ou rosê gold."
-      ],
-      "titulo": "Personalizando, passo a passo",
+      "eyebrow": "05 · Cadernos, cadernetas e livros de colorir",
+      "chip": "Cadernos & Colorir",
+      "passos": [],
+      "titulo": "Cadernos, cadernetas e livros de colorir",
       "produtos": [
-        {
-          "midia": "two tall",
-          "notas": [],
-          "preco": 76.9,
-          "conta": false,
-          "ativo": true,
-          "fotos": [
-            {
-              "src": "planner-capa.jpg",
-              "alt": "Planner Católico 2026 com capa de laço e versículo, wire-o bronze"
-            },
-            {
-              "src": "planner-f4cbae05.jpg",
-              "alt": "Planner Católico"
-            }
-          ],
-          "desc": "Visão mensal, páginas diárias com o calendário litúrgico, acompanhamento de leituras e controle de hábitos — missa diária, Lectio Divina, Laudes, Completas e Terço.",
-          "tipo": "unit",
-          "un": "un",
-          "nome": "Planner Católico",
-          "porUnidade": "",
-          "spec": "Wire-o bronze ou dourado",
-          "sku": "planner",
-          "busca": "planner catolico agenda 2026 habitos lectio divina terco"
-        },
-        {
-          "midia": "two tall",
-          "notas": [],
-          "preco": 59.9,
-          "conta": false,
-          "ativo": true,
-          "fotos": [
-            {
-              "src": "agenda-capa.jpg",
-              "alt": "Agendas 2026 com capas personalizadas em wire-o"
-            },
-            {
-              "src": "agenda-capa-2.jpg",
-              "alt": "Página de abertura da Agenda 2026"
-            }
-          ],
-          "desc": "Horário semanal, abertura de mês personalizável conforme o tema e páginas diárias com espaço para anotações. A capa é desenhada do zero, com o nome em hotstamping.",
-          "tipo": "unit",
-          "un": "un",
-          "nome": "Agenda 2026",
-          "porUnidade": "",
-          "spec": "Wire-o branco",
-          "sku": "agenda",
-          "busca": "agenda 2026 planner semanal diaria"
-        },
         {
           "midia": "two tall",
           "notas": [],
@@ -986,10 +930,10 @@
           "busca": "bobbie goods colorir livro de colorir desenho crianca lembrancinha infantil"
         }
       ],
-      "lede": "O miolo é nosso, a capa é sua: você escolhe o modelo, o interior, a laminação e o nome que vai em hotstamping. Os cinco passos abaixo valem para o planner, a agenda e o caderno.",
+      "lede": "A capa é sua: o nome e o tema que você escolher vão impressos no caderno, na caderneta ou no livro de colorir.",
       "id": "planners",
       "busca": "",
-      "menu": "Planners & Cadernos"
+      "menu": "Cadernos & Colorir"
     }
   ],
   "prazos": {
