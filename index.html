@@ -1641,6 +1641,8 @@ button.fab{border:0;cursor:pointer;font:inherit;font-weight:600;font-size:14px}
 .banner-planner img{width:100%;height:auto;display:block}
 #nav a.nav-planner{background:#8C5E3A;color:#FFFCF8!important;font-weight:700;border-radius:999px;padding:6px 14px;margin-right:4px;letter-spacing:.12em}
 #nav a.nav-planner:hover{background:#3A2A20}
+#nav a.nav-agenda{background:#89507F;color:#FFFFFF!important;font-weight:700;border-radius:999px;padding:6px 14px;margin-right:4px;letter-spacing:.12em}
+#nav a.nav-agenda:hover{background:#3A2C3C}
 </style>
 <script>
 (function(){
@@ -1650,6 +1652,8 @@ button.fab{border:0;cursor:pointer;font:inherit;font-weight:600;font-size:14px}
     var a=document.createElement('a');
     a.className='nav-planner';a.href='planner2027.html';a.textContent='Planner 2027';
     nav.insertBefore(a,nav.firstChild);
+    var b=document.createElement("a");b.className="nav-agenda";b.href="agenda2027.html";b.textContent="Agenda 2027";
+    nav.insertBefore(b,a.nextSibling);
   }
   var nav=document.getElementById('nav');
   if(nav){new MutationObserver(poe).observe(nav,{childList:true});poe();}
